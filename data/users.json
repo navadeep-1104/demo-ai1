@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "username": "navadeep",
+      "email": "king@gmail.com",
+      "password": "12345"
+    },
+    {
+      "username": "navadeep2",
+      "email": "123@gmail.com",
+      "password": "12345"
+    }
+  ]
+}

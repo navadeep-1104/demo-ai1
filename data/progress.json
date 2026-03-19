@@ -1,0 +1,28 @@
+{
+  "progress": {
+    "king@gmail.com": {
+      "c": {
+        "completed": true,
+        "updatedAt": "2026-03-19T07:07:43.297Z"
+      },
+      "cpp": {
+        "completed": true,
+        "updatedAt": "2026-03-17T21:38:25.472Z"
+      },
+      "python": {
+        "completed": true,
+        "updatedAt": "2026-03-17T21:37:33.655Z"
+      },
+      "embeddedc": {
+        "completed": true,
+        "updatedAt": "2026-03-18T18:18:03.668Z"
+      }
+    },
+    "123@gmail.com": {
+      "python": {
+        "completed": true,
+        "updatedAt": "2026-03-17T21:51:16.761Z"
+      }
+    }
+  }
+}

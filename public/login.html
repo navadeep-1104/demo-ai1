@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login · EASY WEB</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span>🌐</span>
+      <div>
+        EASY <span>WEB</span>
+      </div>
+    </div>
+    <nav class="nav"></nav>
+  </header>
+
+  <main class="container">
+    <section class="section" style="max-width: 520px; margin: 0 auto;">
+      <h1>Welcome back</h1>
+      <p>Log in to continue learning with EASY WEB.</p>
+
+      <div class="message" style="margin-bottom: 1rem; color: #ffb0b0;"></div>
+
+      <form id="loginForm" class="form">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required class="input" />
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required class="input" />
+
+        <button class="button primary" type="submit" style="width:100%; margin-top: 1rem;">Log in</button>
+      </form>
+
+      <p style="margin-top: 1.5rem; color: var(--muted);">
+        Don't have an account? <a href="/signup.html">Create one</a>.
+      </p>
+    </section>
+  </main>
+
+  <script src="/js/script.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>

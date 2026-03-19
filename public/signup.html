@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up · EASY WEB</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span>🌐</span>
+      <div>
+        EASY <span>WEB</span>
+      </div>
+    </div>
+    <nav class="nav"></nav>
+  </header>
+
+  <main class="container">
+    <section class="section" style="max-width: 520px; margin: 0 auto;">
+      <h1>Create your account</h1>
+      <p>Sign up to access courses, track progress, and ask the AI Tutor for help.</p>
+
+      <div class="message" style="margin-bottom: 1rem; color: #ffb0b0;"></div>
+
+      <form id="signupForm" class="form">
+        <label for="username">Name</label>
+        <input id="username" name="username" type="text" placeholder="Your name" required class="input" />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required class="input" />
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required class="input" />
+
+        <button class="button primary" type="submit" style="width:100%; margin-top: 1rem;">Create account</button>
+      </form>
+
+      <p style="margin-top: 1.5rem; color: var(--muted);">
+        Already have an account? <a href="/login.html">Log in</a>.
+      </p>
+    </section>
+  </main>
+
+  <script src="/js/script.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>

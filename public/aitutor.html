@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tutor · EASY WEB</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span>🤖</span>
+      <div>
+        EASY <span>WEB</span>
+      </div>
+    </div>
+    <nav class="nav"></nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>AI Tutor</h1>
+      <p>
+        Ask questions about programming concepts, debug your code, or get help writing your first programs.
+        The AI Tutor is designed to keep explanations simple and beginner-friendly.
+      </p>
+
+      <div class="chat">
+        <div class="messages"></div>
+        <form id="tutorForm" class="controls">
+          <input id="tutorInput" class="input" type="text" placeholder="Ask me anything about programming…" required />
+          <button class="button primary" type="submit">Send</button>
+        </form>
+      </div>
+
+      <div style="margin-top: 2rem; color: var(--muted);">
+        <p><strong>Tip:</strong> Describe the problem you're trying to solve and any errors you're seeing.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/script.js" defer></script>
+  <script src="/js/ai.js" defer></script>
+</body>
+</html>
